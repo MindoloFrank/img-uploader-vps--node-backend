@@ -2,10 +2,8 @@ const express = require('express');
 const cors = require('cors');
 const mongoose = require('mongoose');
 require('dotenv').config();
-const ImageSchema = require('./Schemas/Image')
 
 // Import models
-const UsersModel = require('./Schemas/users');
 const ImageUploadRoute = require('./routes/create/image')
 
 const app = express();
